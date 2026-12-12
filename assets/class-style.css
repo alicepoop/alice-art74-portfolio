@@ -1,0 +1,28 @@
+
+body{margin:0;background:#f7f7f7;color:#222;font-family:Arial,sans-serif;line-height:1.6}
+
+main{width:min(900px,88%);margin:0 auto;padding:40px 0 70px}
+
+.portfolio-header-image{width:100%;height:350px;margin-bottom:45px;overflow:hidden}
+
+.portfolio-header-image img{display:block;width:100%;height:100%;object-fit:cover}
+
+.about-me{padding:20px 0 55px}
+
+h1{font-size:42px;margin:0 0 20px}
+
+h2{font-size:30px;margin:0 0 20px}
+
+h3{font-size:22px;margin:20px 0 8px}
+
+.project-section{border-top:1px solid #bbb;padding:45px 0 55px}
+
+.project-image{background:#e8e8e8;padding:12px;margin:15px 0;overflow:hidden}
+
+.project-image img{display:block;width:100%;height:auto}
+
+a{color:#174ea6;margin-right:20px}
+
+footer{text-align:center;border-top:1px solid #bbb;padding:25px;color:#666;font-size:14px}
+
+@media(max-width:600px){h1{font-size:34px}h2{font-size:25px}main{width:90%}}
